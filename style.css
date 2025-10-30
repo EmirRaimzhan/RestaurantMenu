@@ -1,0 +1,91 @@
+.nav{
+    display: flex;
+    justify-content: flex-end;
+    background-color: #1E93AB;
+    padding: 20px;
+}
+
+.item {
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.item:hover {
+    padding: 10px;
+    text-decoration: none;
+    background-color: #E62727;
+}
+
+.start {
+    margin-right: auto;
+}
+
+body {
+    background-color: #DCDCDC;
+    margin: 0;
+}
+
+.article {
+    display: flex;
+    flex-direction: column;
+}
+
+.parent {
+    display: flex;
+    justify-content: space-around;
+}
+
+img {
+    border: 7px #5D688A solid;
+}
+
+del {
+    color: red;
+    font-size: 25px;
+}
+
+ins {
+    color: green;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+.heading {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+
+h1, h2, h3 {
+    color: #5682B1;
+}
+
+.section-input {
+    color: #fff;
+    background-color: #C5172E;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+p {
+    color: #FF204E;
+}
+
+.story-script-regular {
+    font-family: "Story Script", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.textarea {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    width: 50%;
+}
+
+.submit {
+    padding: 10px;
+}
